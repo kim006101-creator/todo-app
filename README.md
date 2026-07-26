@@ -1,16 +1,22 @@
-# React + Vite
+# 할 일 목록
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React + Vite로 만든 간단한 할 일 관리 웹 앱입니다.
 
-Currently, two official plugins are available:
+## 기능
+- 할 일 추가 / 완료 토글 / 삭제
+- 마감일, 카테고리(업무/개인/기타) 지정
+- 카테고리·완료상태 필터링
+- localStorage를 이용한 데이터 저장
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 개발
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 빌드
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run build
+```
